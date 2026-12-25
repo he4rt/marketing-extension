@@ -28,7 +28,7 @@
     "lint-staged": "17.6.0",
     "npm-check-updates": "23.1.1",
     "tailwindcss": "4.3.5",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "dependencies": {
     "@preact/signals": "2.11.4",
